@@ -1,0 +1,99 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Fontes do Google */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap');
+
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background-color: #f8fafc;
+  color: #1e293b;
+  line-height: 1.6;
+}
+
+/* Estilos customizados para o canvas */
+.canvas-container {
+  @apply bg-white shadow-lg rounded-lg;
+}
+
+/* Scrollbar customizada */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-gray-100 rounded;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-gray-300 rounded hover:bg-gray-400;
+}
+
+/* Utilitários para grid de produtos */
+.product-slot {
+  @apply border-2 border-encarte-cyan/50 bg-white/80 backdrop-blur-sm;
+  transition: all 0.2s ease;
+}
+
+.product-slot:hover {
+  @apply border-encarte-cyan bg-encarte-cyan/10;
+}
+
+/* Preço formatado */
+.price-display {
+  @apply font-price font-bold text-price-main;
+}
+
+.price-real {
+  @apply text-4xl md:text-5xl;
+}
+
+.price-cents {
+  @apply text-xl md:text-2xl align-super;
+}
+
+/* Botões customizados */
+.btn-primary {
+  @apply bg-encarte-blue text-white px-4 py-2 rounded-lg font-medium 
+         hover:bg-blue-600 transition-colors duration-200
+         focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2;
+}
+
+.btn-secondary {
+  @apply bg-gray-200 text-gray-800 px-4 py-2 rounded-lg font-medium 
+         hover:bg-gray-300 transition-colors duration-200
+         focus:outline-none focus:ring-2 focus:ring-gray-400 focus:ring-offset-2;
+}
+
+.btn-danger {
+  @apply bg-red-600 text-white px-4 py-2 rounded-lg font-medium 
+         hover:bg-red-700 transition-colors duration-200
+         focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-offset-2;
+}
+
+/* Cards */
+.card {
+  @apply bg-white rounded-xl shadow-md p-6 border border-gray-100 
+         hover:shadow-lg transition-shadow duration-200;
+}
+
+/* Inputs */
+.input-field {
+  @apply w-full px-4 py-2 border border-gray-300 rounded-lg 
+         focus:outline-none focus:ring-2 focus:ring-encarte-blue focus:border-transparent
+         placeholder-gray-400;
+}
+
+/* Labels */
+.label {
+  @apply block text-sm font-medium text-gray-700 mb-1;
+}
